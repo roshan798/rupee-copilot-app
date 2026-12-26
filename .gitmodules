@@ -1,0 +1,6 @@
+[submodule "rupee_copilot"]
+	path = rupee_copilot
+	url = https://github.com/roshan798/rupee-copilot.git
+[submodule "rupeecopilot-web"]
+	path = rupeecopilot-web
+	url = https://github.com/roshan798/rupee-copilot-web.git
